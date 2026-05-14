@@ -1,0 +1,97 @@
+.sidebar-item {
+
+  transition: var(--transition);
+
+  color: var(--text-secondary);
+}
+
+.sidebar-item:hover {
+
+  background:
+    rgba(124,58,237,0.15);
+
+  color: white;
+
+  transform: translateX(6px);
+}
+
+.metric-card {
+
+  background:
+    rgba(255,255,255,0.05);
+
+  border:
+    1px solid rgba(255,255,255,0.06);
+
+  backdrop-filter:
+    blur(20px);
+
+  border-radius:
+    24px;
+
+  padding: 24px;
+
+  transition:
+    0.3s ease;
+}
+
+.metric-card:hover {
+
+  transform:
+    translateY(-8px);
+
+  box-shadow:
+    0 20px 40px rgba(0,0,0,0.4);
+}
+
+.metric-card {
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+.metric-card::before {
+
+  content: '';
+
+  position: absolute;
+
+  width: 200px;
+  height: 200px;
+
+  background:
+    radial-gradient(
+      rgba(124,58,237,0.15),
+      transparent
+    );
+
+  top: -80px;
+  right: -80px;
+}
+
+.metric-card:hover {
+
+  border-color:
+    rgba(124,58,237,0.4);
+}
+
+canvas {
+  width: 100% !important;
+}
+
+#commandPalette {
+  backdrop-filter: blur(12px);
+}
+
+.sidebar-item.active {
+
+  background:
+    rgba(124,58,237,0.2);
+
+  color: white;
+}
+
+input::placeholder {
+  color: #64748b;
+}

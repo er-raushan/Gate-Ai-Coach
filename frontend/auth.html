@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8" />
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    />
+
+    <title>
+        GATE AI Coach 2027
+    </title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    />
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    />
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet"
+    />
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <style>
+
+        *{
+            font-family:
+                'Inter',
+                sans-serif;
+        }
+
+        body{
+
+            background:
+                radial-gradient(
+                    circle at top left,
+                    rgba(124,58,237,0.25),
+                    transparent 30%
+                ),
+
+                radial-gradient(
+                    circle at bottom right,
+                    rgba(6,182,212,0.2),
+                    transparent 30%
+                ),
+
+                #020617;
+
+            min-height:100vh;
+
+            color:white;
+
+            overflow-x:hidden;
+        }
+
+        .glass-card{
+
+            background:
+                rgba(255,255,255,0.05);
+
+            border:
+                1px solid rgba(255,255,255,0.08);
+
+            backdrop-filter:
+                blur(20px);
+
+            box-shadow:
+                0 20px 60px rgba(0,0,0,0.4);
+        }
+
+        .auth-input{
+
+            background:
+                rgba(255,255,255,0.05);
+
+            border:
+                1px solid rgba(255,255,255,0.08);
+
+            transition:0.3s;
+        }
+
+        .auth-input:focus{
+
+            border-color:
+                rgba(124,58,237,0.8);
+
+            box-shadow:
+                0 0 0 4px rgba(124,58,237,0.2);
+
+            outline:none;
+        }
+
+        .glow-btn{
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #7c3aed,
+                    #06b6d4
+                );
+
+            transition:0.3s;
+        }
+
+        .glow-btn:hover{
+
+            transform:
+                translateY(-2px);
+
+            box-shadow:
+                0 10px 30px rgba(124,58,237,0.4);
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="
+        min-h-screen
+        flex
+        items-center
+        justify-center
+        px-6
+        py-10
+    ">
+
+        <div class="
+            w-full
+            max-w-6xl
+
+            grid
+            lg:grid-cols-2
+
+            rounded-[40px]
+
+            overflow-hidden
+
+            glass-card
+        ">
+
+            <!-- LEFT -->
+
+            <div class="
+                hidden
+                lg:flex
+
+                flex-col
+                justify-between
+
+                p-14
+
+                bg-gradient-to-br
+                from-violet-700/30
+                to-cyan-500/10
+            ">
+
+                <div>
+
+                    <div class="
+                        w-24
+                        h-24
+
+                        rounded-3xl
+
+                        bg-gradient-to-r
+                        from-violet-600
+                        to-cyan-500
+
+                        flex
+                        items-center
+                        justify-center
+
+                        text-5xl
+
+                        mb-10
+                    ">
+                        🚀
+                    </div>
+
+                    <h1 class="
+                        text-6xl
+                        font-black
+                        leading-tight
+                        mb-6
+                    ">
+                        GATE AI
+                        Coach 2027
+                    </h1>
+
+                    <p class="
+                        text-slate-300
+                        text-xl
+                        leading-10
+                    ">
+
+                        AI Powered
+                        Enterprise GATE
+                        Preparation Platform
+
+                    </p>
+
+                </div>
+
+                <div class="
+                    grid
+                    grid-cols-2
+                    gap-5
+                ">
+
+                    <div class="
+                        p-5
+                        rounded-3xl
+                        bg-white/5
+                    ">
+                        📈 Smart Analytics
+                    </div>
+
+                    <div class="
+                        p-5
+                        rounded-3xl
+                        bg-white/5
+                    ">
+                        🤖 AI Mentor
+                    </div>
+
+                    <div class="
+                        p-5
+                        rounded-3xl
+                        bg-white/5
+                    ">
+                        🧠 Adaptive Learning
+                    </div>
+
+                    <div class="
+                        p-5
+                        rounded-3xl
+                        bg-white/5
+                    ">
+                        🏆 Rank Prediction
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT -->
+
+            <div class="
+                p-8
+                md:p-14
+            ">
+
+                <!-- TOGGLE -->
+
+                <div class="
+                    flex
+                    bg-white/5
+                    rounded-2xl
+                    p-2
+                    mb-10
+                ">
+
+                    <button
+                        id="loginTab"
+                        class="
+                            flex-1
+                            py-4
+                            rounded-2xl
+                            bg-violet-600
+                            font-semibold
+                        "
+                    >
+                        Login
+                    </button>
+
+                    <button
+                        id="signupTab"
+                        class="
+                            flex-1
+                            py-4
+                            rounded-2xl
+                            font-semibold
+                        "
+                    >
+                        Sign Up
+                    </button>
+
+                </div>
+
+                <!-- LOGIN FORM -->
+
+                <form
+                    id="loginForm"
+                    class="space-y-6"
+                >
+
+                    <div>
+
+                        <label class="
+                            block
+                            mb-3
+                            text-slate-400
+                        ">
+                            Email
+                        </label>
+
+                        <input
+                            type="email"
+                            id="loginEmail"
+
+                            placeholder="Enter your email"
+
+                            class="
+                                auth-input
+                                w-full
+                                rounded-2xl
+                                px-5
+                                py-4
+                            "
+                        />
+
+                    </div>
+
+                    <div>
+
+                        <label class="
+                            block
+                            mb-3
+                            text-slate-400
+                        ">
+                            Password
+                        </label>
+
+                        <input
+                            type="password"
+                            id="loginPassword"
+
+                            placeholder="Enter password"
+
+                            class="
+                                auth-input
+                                w-full
+                                rounded-2xl
+                                px-5
+                                py-4
+                            "
+                        />
+
+                    </div>
+
+                    <button
+                        type="submit"
+
+                        class="
+                            glow-btn
+                            w-full
+                            py-4
+                            rounded-2xl
+                            font-bold
+                            text-lg
+                        "
+                    >
+                        Login
+                    </button>
+
+                </form>
+
+                <!-- SIGNUP FORM -->
+
+                <form
+                    id="signupForm"
+                    class="
+                        space-y-6
+                        hidden
+                    "
+                >
+
+                    <div>
+
+                        <label class="
+                            block
+                            mb-3
+                            text-slate-400
+                        ">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="signupName"
+
+                            placeholder="Enter full name"
+
+                            class="
+                                auth-input
+                                w-full
+                                rounded-2xl
+                                px-5
+                                py-4
+                            "
+                        />
+
+                    </div>
+
+                    <div>
+
+                        <label class="
+                            block
+                            mb-3
+                            text-slate-400
+                        ">
+                            Email
+                        </label>
+
+                        <input
+                            type="email"
+                            id="signupEmail"
+
+                            placeholder="Enter email"
+
+                            class="
+                                auth-input
+                                w-full
+                                rounded-2xl
+                                px-5
+                                py-4
+                            "
+                        />
+
+                    </div>
+
+                    <div>
+
+                        <label class="
+                            block
+                            mb-3
+                            text-slate-400
+                        ">
+                            Password
+                        </label>
+
+                        <input
+                            type="password"
+                            id="signupPassword"
+
+                            placeholder="Create password"
+
+                            class="
+                                auth-input
+                                w-full
+                                rounded-2xl
+                                px-5
+                                py-4
+                            "
+                        />
+
+                    </div>
+
+                    <button
+                        type="submit"
+
+                        class="
+                            glow-btn
+                            w-full
+                            py-4
+                            rounded-2xl
+                            font-bold
+                            text-lg
+                        "
+                    >
+                        Create Account
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script type="module">
+
+        const loginTab =
+            document.getElementById(
+                'loginTab'
+            )
+
+        const signupTab =
+            document.getElementById(
+                'signupTab'
+            )
+
+        const loginForm =
+            document.getElementById(
+                'loginForm'
+            )
+
+        const signupForm =
+            document.getElementById(
+                'signupForm'
+            )
+
+        // TAB SWITCHING
+
+        loginTab.addEventListener(
+            'click',
+            () => {
+
+                loginForm.classList.remove(
+                    'hidden'
+                )
+
+                signupForm.classList.add(
+                    'hidden'
+                )
+
+                loginTab.classList.add(
+                    'bg-violet-600'
+                )
+
+                signupTab.classList.remove(
+                    'bg-violet-600'
+                )
+
+            }
+        )
+
+        signupTab.addEventListener(
+            'click',
+            () => {
+
+                signupForm.classList.remove(
+                    'hidden'
+                )
+
+                loginForm.classList.add(
+                    'hidden'
+                )
+
+                signupTab.classList.add(
+                    'bg-violet-600'
+                )
+
+                loginTab.classList.remove(
+                    'bg-violet-600'
+                )
+
+            }
+        )
+
+        // LOGIN
+
+        loginForm.addEventListener(
+
+            'submit',
+
+            async e => {
+
+                e.preventDefault()
+
+                const email =
+                    document.getElementById(
+                        'loginEmail'
+                    ).value.trim()
+
+                const password =
+                    document.getElementById(
+                        'loginPassword'
+                    ).value.trim()
+
+                try {
+
+                    const response =
+                        await fetch(
+                            'http://127.0.0.1:8000/auth/login',
+                            {
+
+                                method: 'POST',
+
+                                headers: {
+
+                                    'Content-Type':
+                                        'application/json'
+
+                                },
+
+                                body: JSON.stringify({
+
+                                    email: email,
+
+                                    password: password
+
+                                })
+
+                            }
+                        )
+
+                    const data =
+                        await response.json()
+
+                    console.log(data)
+
+                    if(response.ok){
+
+                        localStorage.setItem(
+
+                            'token',
+
+                            data.access_token
+
+                        )
+
+                        alert(
+                            'Login Successful'
+                        )
+
+                        window.location.href =
+                            './index.html'
+
+                    }
+
+                    else {
+
+                        alert(
+                            data.detail ||
+                            'Login Failed'
+                        )
+
+                    }
+
+                }
+
+                catch(error){
+
+                    console.error(error)
+
+                    alert(
+                        'Server Connection Failed'
+                    )
+
+                }
+
+            }
+
+        )
+
+        // SIGNUP
+
+        signupForm.addEventListener(
+            'submit',
+
+            async e => {
+
+                e.preventDefault()
+
+                const name =
+                    document.getElementById(
+                        'signupName'
+                    ).value.trim()
+
+                const email =
+                    document.getElementById(
+                        'signupEmail'
+                    ).value.trim()
+
+                const password =
+                    document.getElementById(
+                        'signupPassword'
+                    ).value.trim()
+
+                try {
+
+                    const response =
+                        await fetch(
+                            'http://127.0.0.1:8000/auth/register',
+                            {
+
+                                method:'POST',
+
+                                headers:{
+                                    'Content-Type':
+                                    'application/json'
+                                },
+
+                                body: JSON.stringify({
+
+                                    name,
+                                    email,
+                                    password
+
+                                })
+
+                            }
+                        )
+
+                    const data =
+                        await response.json()
+
+                    console.log(data)
+
+                    if(response.ok){
+
+                        alert(
+                            'Registration Successful'
+                        )
+
+                        loginTab.click()
+
+                    }
+
+                    else {
+
+                        alert(
+                            data.detail ||
+                            'Registration Failed'
+                        )
+
+                    }
+
+                }
+
+                catch(error){
+
+                    console.error(error)
+
+                    alert(
+                        'Server Connection Failed'
+                    )
+
+                }
+
+            }
+        )
+
+    </script>
+
+</body>
+
+</html>
